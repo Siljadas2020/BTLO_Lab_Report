@@ -4,7 +4,6 @@
 
 | | |
 |---|---|
-| **Analyst** | [Your name] |
 | **Date of analysis** | 13 December 2026 |
 | **Evidence** | `Capture.pcap` (SHA256: `[add hash]`) |
 | **Tools** | Wireshark, NetworkMiner, Brim |
